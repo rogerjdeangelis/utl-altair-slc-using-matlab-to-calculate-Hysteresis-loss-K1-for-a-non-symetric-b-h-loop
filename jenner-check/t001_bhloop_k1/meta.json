@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_bhloop_k1",
+  "source_file": "utl-altair-slc-using-matlab-to-calculate-Hysteresis-loss-K1-for-a-non-symetric-b-h-loop.sas",
+  "source_blob_sha": "fad5a0a0d188a27fd78585b59f6eff9c93a8bc63",
+  "source_commit": "20598e190fe43641284d5e0b1cc92d78e4816ce7",
+  "notes": "Reproduces the upstream headline result. Upstream loads a 21-point non-symmetric B-H loop (Simple_Ferrite) and computes K1 = abs(trapz(H,B)) in Octave/MATLAB. This bundle holds the same 21 (H,B) points in native SAS and evaluates the trapezoidal rule directly in a DATA step, yielding the published K1 = 299.21 J/m^3 per cycle. No external Octave dependency; datalines only."
+}

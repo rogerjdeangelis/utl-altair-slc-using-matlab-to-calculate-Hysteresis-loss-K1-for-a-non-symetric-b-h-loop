@@ -1,0 +1,27 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260714T020019Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA bh_data
+
+NOTE: Processing inline DATALINES (21 lines)
+
+NOTE: Read 21 rows from DATALINES.
+NOTE: Wrote bh_data (21 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _null_
+
+Number of B-H points: 21
+Hysteresis loss K1 = 299.21000 J/m^3 per cycle
+
+NOTE: Read 21 rows from bh_data.
+NOTE: Wrote _null_ (21 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Non-symmetric B-H loop (Simple_Ferrite) - 21 points.
+NOTE: Option TITLE2 changed to Hysteresis loss K1 = 299.21000 J/m^3 per cycle.
+NOTE: PROC PRINT data=bh_data
+
+NOTE: PROC PRINT completed: 21 observations printed, 2 variables
